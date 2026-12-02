@@ -24,12 +24,18 @@ module TrafficTop(
 input btnC, sw, clk,
 output [1:0] psig, csig
     );
-    //wire out;
-    //assign btnC = ~out;
+
+    debouncer USE(
+    .raw(btnC),
+    .stable(pass),
+    .clk(clk),
+    .rst_n(rst)
+    );
+
     Traffic DUT(
     .clk(clk),
     .rst(sw),
-    .P(btnC),
+    .P(pass),
     .csig(csig),
     .psig(psig)
     );

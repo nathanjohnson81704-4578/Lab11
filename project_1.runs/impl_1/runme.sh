@@ -21,7 +21,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='/home/a02421147/ECE2700/project_1/project_1.runs/impl_1'
+HD_PWD='/home/a02421147/ECE2700/project_1/Lab11/project_1.runs/impl_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log
@@ -38,7 +38,7 @@ EAStep()
 }
 
 # pre-commands:
-/bin/touch .init_design.begin.rst
+/bin/touch .write_bitstream.begin.rst
 EAStep vivado -log TrafficTop.vdi -applog -m64 -product Vivado -messageDb vivado.pb -mode batch -source TrafficTop.tcl -notrace
 
 

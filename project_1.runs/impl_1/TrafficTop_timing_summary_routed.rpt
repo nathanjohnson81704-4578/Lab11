@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2.1 (lin64) Build 5266912 Sun Dec 15 09:03:31 MST 2024
-| Date         : Wed Dec  2 15:53:10 2026
+| Date         : Wed Dec  2 16:48:35 2026
 | Host         : el120-04.ece.usu.edu running 64-bit AlmaLinux 9.6 (Sage Margay)
 | Command      : report_timing_summary -max_paths 10 -report_unconstrained -file TrafficTop_timing_summary_routed.rpt -pb TrafficTop_timing_summary_routed.pb -rpx TrafficTop_timing_summary_routed.rpx -warn_on_violation
 | Design       : TrafficTop
@@ -41,11 +41,7 @@ Timing Summary Report
 | ------------------
 ------------------------------------------------------------------------------------------------
 
-Rule       Severity          Description                  Violations  
----------  ----------------  ---------------------------  ----------  
-TIMING-17  Critical Warning  Non-clocked sequential cell  7           
-
-Note: This report is based on the most recent report_methodology run and may not be up-to-date. Run report_methodology on the current design for the latest report.
+No report available as report_methodology has not been run prior. Run report_methodology on the current design for the summary of methodology violations.
 
 
 
@@ -53,12 +49,12 @@ check_timing report
 
 Table of Contents
 -----------------
-1. checking no_clock (7)
+1. checking no_clock (0)
 2. checking constant_clock (0)
 3. checking pulse_width_clock (0)
-4. checking unconstrained_internal_endpoints (14)
-5. checking no_input_delay (2)
-6. checking no_output_delay (4)
+4. checking unconstrained_internal_endpoints (0)
+5. checking no_input_delay (0)
+6. checking no_output_delay (0)
 7. checking multiple_clock (0)
 8. checking generated_clocks (0)
 9. checking loops (0)
@@ -66,9 +62,9 @@ Table of Contents
 11. checking partial_output_delay (0)
 12. checking latch_loops (0)
 
-1. checking no_clock (7)
+1. checking no_clock (0)
 ------------------------
- There are 7 register/latch pins with no clock driven by root clock pin: clk (HIGH)
+ There are 0 register/latch pins with no clock.
 
 
 2. checking constant_clock (0)
@@ -81,23 +77,23 @@ Table of Contents
  There are 0 register/latch pins which need pulse_width check
 
 
-4. checking unconstrained_internal_endpoints (14)
--------------------------------------------------
- There are 14 pins that are not constrained for maximum delay. (HIGH)
+4. checking unconstrained_internal_endpoints (0)
+------------------------------------------------
+ There are 0 pins that are not constrained for maximum delay.
 
  There are 0 pins that are not constrained for maximum delay due to constant clock.
 
 
-5. checking no_input_delay (2)
+5. checking no_input_delay (0)
 ------------------------------
- There are 2 input ports with no input delay specified. (HIGH)
+ There are 0 input ports with no input delay specified.
 
  There are 0 input ports with no input delay but user has a false path constraint.
 
 
-6. checking no_output_delay (4)
+6. checking no_output_delay (0)
 -------------------------------
- There are 4 ports with no output delay specified. (HIGH)
+ There are 0 ports with no output delay specified.
 
  There are 0 ports with no output delay but user has a false path constraint
 
@@ -142,16 +138,20 @@ Table of Contents
 
     WNS(ns)      TNS(ns)  TNS Failing Endpoints  TNS Total Endpoints      WHS(ns)      THS(ns)  THS Failing Endpoints  THS Total Endpoints     WPWS(ns)     TPWS(ns)  TPWS Failing Endpoints  TPWS Total Endpoints  
     -------      -------  ---------------------  -------------------      -------      -------  ---------------------  -------------------     --------     --------  ----------------------  --------------------  
-        inf        0.000                      0                   18          inf        0.000                      0                   18           NA           NA                      NA                    NA  
+         NA           NA                     NA                   NA           NA           NA                     NA                   NA           NA           NA                      NA                    NA  
 
 
-There are no user specified timing constraints.
+All user specified timing constraints are met.
 
 
 ------------------------------------------------------------------------------------------------
 | Clock Summary
 | -------------
 ------------------------------------------------------------------------------------------------
+
+Clock        Waveform(ns)       Period(ns)      Frequency(MHz)
+-----        ------------       ----------      --------------
+sys_clk_pin  {0.000 5.000}      10.000          100.000         
 
 
 ------------------------------------------------------------------------------------------------
@@ -197,413 +197,11 @@ Path Group    From Clock    To Clock
 
 Path Group    From Clock    To Clock    
 ----------    ----------    --------    
-(none)                                    
 
 
 ------------------------------------------------------------------------------------------------
 | Timing Details
 | --------------
 ------------------------------------------------------------------------------------------------
-
-
---------------------------------------------------------------------------------------
-Path Group:  (none)
-From Clock:  
-  To Clock:  
-
-Max Delay            18 Endpoints
-Min Delay            18 Endpoints
---------------------------------------------------------------------------------------
-
-
-Max Delay Paths
---------------------------------------------------------------------------------------
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[2]/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            csig[1]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        7.135ns  (logic 4.157ns (58.266%)  route 2.978ns (41.734%))
-  Logic Levels:           3  (FDCE=1 LUT2=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[2]/C
-    SLICE_X64Y40         FDCE (Prop_fdce_C_Q)         0.518     0.518 r  DUT/FSM_onehot_state_reg[2]/Q
-                         net (fo=3, routed)           0.673     1.191    DUT/out0[1]
-    SLICE_X64Y40         LUT2 (Prop_lut2_I0_O)        0.124     1.315 r  DUT/csig_OBUF[1]_inst_i_1/O
-                         net (fo=1, routed)           2.305     3.620    csig_OBUF[1]
-    P1                   OBUF (Prop_obuf_I_O)         3.515     7.135 r  csig_OBUF[1]_inst/O
-                         net (fo=0)                   0.000     7.135    csig[1]
-    P1                                                                r  csig[1] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[3]_lopt_replica/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            psig[0]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        6.924ns  (logic 4.036ns (58.294%)  route 2.888ns (41.706%))
-  Logic Levels:           2  (FDCE=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[3]_lopt_replica/C
-    SLICE_X64Y40         FDCE (Prop_fdce_C_Q)         0.518     0.518 r  DUT/FSM_onehot_state_reg[3]_lopt_replica/Q
-                         net (fo=1, routed)           2.888     3.406    lopt_1
-    P3                   OBUF (Prop_obuf_I_O)         3.518     6.924 r  psig_OBUF[0]_inst/O
-                         net (fo=0)                   0.000     6.924    psig[0]
-    P3                                                                r  psig[0] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[1]_lopt_replica/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            csig[0]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        6.819ns  (logic 4.039ns (59.234%)  route 2.780ns (40.766%))
-  Logic Levels:           2  (FDCE=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[1]_lopt_replica/C
-    SLICE_X64Y40         FDCE (Prop_fdce_C_Q)         0.518     0.518 r  DUT/FSM_onehot_state_reg[1]_lopt_replica/Q
-                         net (fo=1, routed)           2.780     3.298    lopt
-    L1                   OBUF (Prop_obuf_I_O)         3.521     6.819 r  csig_OBUF[0]_inst/O
-                         net (fo=0)                   0.000     6.819    csig[0]
-    L1                                                                r  csig[0] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 btnC
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[0]/D
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.840ns  (logic 1.589ns (27.213%)  route 4.251ns (72.787%))
-  Logic Levels:           2  (IBUF=1 LUT3=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    U18                                               0.000     0.000 f  btnC (IN)
-                         net (fo=0)                   0.000     0.000    btnC
-    U18                  IBUF (Prop_ibuf_I_O)         1.441     1.441 f  btnC_IBUF_inst/O
-                         net (fo=2, routed)           3.869     5.310    DUT/btnC_IBUF
-    SLICE_X64Y40         LUT3 (Prop_lut3_I1_O)        0.148     5.458 r  DUT/FSM_onehot_state[0]_i_1/O
-                         net (fo=1, routed)           0.382     5.840    DUT/FSM_onehot_state[0]_i_1_n_0
-    SLICE_X65Y40         FDPE                                         r  DUT/FSM_onehot_state_reg[0]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[2]_lopt_replica/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            psig[1]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.831ns  (logic 4.022ns (68.969%)  route 1.809ns (31.031%))
-  Logic Levels:           2  (FDCE=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y34         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[2]_lopt_replica/C
-    SLICE_X64Y34         FDCE (Prop_fdce_C_Q)         0.518     0.518 r  DUT/FSM_onehot_state_reg[2]_lopt_replica/Q
-                         net (fo=1, routed)           1.809     2.327    lopt_2
-    U3                   OBUF (Prop_obuf_I_O)         3.504     5.831 r  psig_OBUF[1]_inst/O
-                         net (fo=0)                   0.000     5.831    psig[1]
-    U3                                                                r  psig[1] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 btnC
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[1]_lopt_replica/D
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.822ns  (logic 1.565ns (26.888%)  route 4.256ns (73.112%))
-  Logic Levels:           2  (IBUF=1 LUT2=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    U18                                               0.000     0.000 r  btnC (IN)
-                         net (fo=0)                   0.000     0.000    btnC
-    U18                  IBUF (Prop_ibuf_I_O)         1.441     1.441 r  btnC_IBUF_inst/O
-                         net (fo=2, routed)           3.867     5.308    DUT/btnC_IBUF
-    SLICE_X64Y40         LUT2 (Prop_lut2_I1_O)        0.124     5.432 r  DUT/FSM_onehot_state[1]_i_1/O
-                         net (fo=2, routed)           0.390     5.822    DUT/FSM_onehot_state[1]_i_1_n_0
-    SLICE_X64Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[1]_lopt_replica/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 btnC
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[1]/D
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.632ns  (logic 1.565ns (27.791%)  route 4.067ns (72.209%))
-  Logic Levels:           2  (IBUF=1 LUT2=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    U18                                               0.000     0.000 r  btnC (IN)
-                         net (fo=0)                   0.000     0.000    btnC
-    U18                  IBUF (Prop_ibuf_I_O)         1.441     1.441 r  btnC_IBUF_inst/O
-                         net (fo=2, routed)           3.867     5.308    DUT/btnC_IBUF
-    SLICE_X64Y40         LUT2 (Prop_lut2_I1_O)        0.124     5.432 r  DUT/FSM_onehot_state[1]_i_1/O
-                         net (fo=2, routed)           0.200     5.632    DUT/FSM_onehot_state[1]_i_1_n_0
-    SLICE_X65Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[1]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 sw
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[0]/PRE
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.618ns  (logic 1.461ns (26.011%)  route 4.157ns (73.989%))
-  Logic Levels:           1  (IBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    V16                                               0.000     0.000 f  sw (IN)
-                         net (fo=0)                   0.000     0.000    sw
-    V16                  IBUF (Prop_ibuf_I_O)         1.461     1.461 f  sw_IBUF_inst/O
-                         net (fo=7, routed)           4.157     5.618    DUT/in1
-    SLICE_X65Y40         FDPE                                         f  DUT/FSM_onehot_state_reg[0]/PRE
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 sw
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[1]/CLR
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.618ns  (logic 1.461ns (26.011%)  route 4.157ns (73.989%))
-  Logic Levels:           1  (IBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    V16                                               0.000     0.000 f  sw (IN)
-                         net (fo=0)                   0.000     0.000    sw
-    V16                  IBUF (Prop_ibuf_I_O)         1.461     1.461 f  sw_IBUF_inst/O
-                         net (fo=7, routed)           4.157     5.618    DUT/in1
-    SLICE_X65Y40         FDCE                                         f  DUT/FSM_onehot_state_reg[1]/CLR
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 sw
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[1]_lopt_replica/CLR
-  Path Group:             (none)
-  Path Type:              Max at Slow Process Corner
-  Data Path Delay:        5.618ns  (logic 1.461ns (26.011%)  route 4.157ns (73.989%))
-  Logic Levels:           1  (IBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    V16                                               0.000     0.000 f  sw (IN)
-                         net (fo=0)                   0.000     0.000    sw
-    V16                  IBUF (Prop_ibuf_I_O)         1.461     1.461 f  sw_IBUF_inst/O
-                         net (fo=7, routed)           4.157     5.618    DUT/in1
-    SLICE_X64Y40         FDCE                                         f  DUT/FSM_onehot_state_reg[1]_lopt_replica/CLR
-  -------------------------------------------------------------------    -------------------
-
-
-
-
-
-Min Delay Paths
---------------------------------------------------------------------------------------
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[2]/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            DUT/FSM_onehot_state_reg[3]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.345ns  (logic 0.164ns (47.484%)  route 0.181ns (52.516%))
-  Logic Levels:           1  (FDCE=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[2]/C
-    SLICE_X64Y40         FDCE (Prop_fdce_C_Q)         0.164     0.164 r  DUT/FSM_onehot_state_reg[2]/Q
-                         net (fo=3, routed)           0.181     0.345    DUT/out0[1]
-    SLICE_X64Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[3]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[0]/C
-                            (rising edge-triggered cell FDPE)
-  Destination:            DUT/FSM_onehot_state_reg[1]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.355ns  (logic 0.186ns (52.439%)  route 0.169ns (47.561%))
-  Logic Levels:           2  (FDPE=1 LUT2=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y40         FDPE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[0]/C
-    SLICE_X65Y40         FDPE (Prop_fdpe_C_Q)         0.141     0.141 r  DUT/FSM_onehot_state_reg[0]/Q
-                         net (fo=2, routed)           0.102     0.243    DUT/FSM_onehot_state_reg_n_0_[0]
-    SLICE_X64Y40         LUT2 (Prop_lut2_I0_O)        0.045     0.288 r  DUT/FSM_onehot_state[1]_i_1/O
-                         net (fo=2, routed)           0.066     0.355    DUT/FSM_onehot_state[1]_i_1_n_0
-    SLICE_X65Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[1]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[1]/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            DUT/FSM_onehot_state_reg[2]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.377ns  (logic 0.141ns (37.423%)  route 0.236ns (62.577%))
-  Logic Levels:           1  (FDCE=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[1]/C
-    SLICE_X65Y40         FDCE (Prop_fdce_C_Q)         0.141     0.141 r  DUT/FSM_onehot_state_reg[1]/Q
-                         net (fo=2, routed)           0.236     0.377    DUT/csig_OBUF[0]
-    SLICE_X64Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[2]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[2]/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            DUT/FSM_onehot_state_reg[3]_lopt_replica/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.406ns  (logic 0.164ns (40.429%)  route 0.242ns (59.571%))
-  Logic Levels:           1  (FDCE=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[2]/C
-    SLICE_X64Y40         FDCE (Prop_fdce_C_Q)         0.164     0.164 r  DUT/FSM_onehot_state_reg[2]/Q
-                         net (fo=3, routed)           0.242     0.406    DUT/out0[1]
-    SLICE_X64Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[3]_lopt_replica/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[0]/C
-                            (rising edge-triggered cell FDPE)
-  Destination:            DUT/FSM_onehot_state_reg[0]/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.406ns  (logic 0.189ns (46.498%)  route 0.217ns (53.502%))
-  Logic Levels:           2  (FDPE=1 LUT3=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y40         FDPE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[0]/C
-    SLICE_X65Y40         FDPE (Prop_fdpe_C_Q)         0.141     0.141 r  DUT/FSM_onehot_state_reg[0]/Q
-                         net (fo=2, routed)           0.098     0.239    DUT/FSM_onehot_state_reg_n_0_[0]
-    SLICE_X64Y40         LUT3 (Prop_lut3_I2_O)        0.048     0.287 r  DUT/FSM_onehot_state[0]_i_1/O
-                         net (fo=1, routed)           0.119     0.406    DUT/FSM_onehot_state[0]_i_1_n_0
-    SLICE_X65Y40         FDPE                                         r  DUT/FSM_onehot_state_reg[0]/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[0]/C
-                            (rising edge-triggered cell FDPE)
-  Destination:            DUT/FSM_onehot_state_reg[1]_lopt_replica/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.415ns  (logic 0.186ns (44.823%)  route 0.229ns (55.177%))
-  Logic Levels:           2  (FDPE=1 LUT2=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y40         FDPE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[0]/C
-    SLICE_X65Y40         FDPE (Prop_fdpe_C_Q)         0.141     0.141 r  DUT/FSM_onehot_state_reg[0]/Q
-                         net (fo=2, routed)           0.102     0.243    DUT/FSM_onehot_state_reg_n_0_[0]
-    SLICE_X64Y40         LUT2 (Prop_lut2_I0_O)        0.045     0.288 r  DUT/FSM_onehot_state[1]_i_1/O
-                         net (fo=2, routed)           0.127     0.415    DUT/FSM_onehot_state[1]_i_1_n_0
-    SLICE_X64Y40         FDCE                                         r  DUT/FSM_onehot_state_reg[1]_lopt_replica/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[1]/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            DUT/FSM_onehot_state_reg[2]_lopt_replica/D
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        0.460ns  (logic 0.141ns (30.636%)  route 0.319ns (69.364%))
-  Logic Levels:           1  (FDCE=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X65Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[1]/C
-    SLICE_X65Y40         FDCE (Prop_fdce_C_Q)         0.141     0.141 r  DUT/FSM_onehot_state_reg[1]/Q
-                         net (fo=2, routed)           0.319     0.460    DUT/csig_OBUF[0]
-    SLICE_X64Y34         FDCE                                         r  DUT/FSM_onehot_state_reg[2]_lopt_replica/D
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[2]_lopt_replica/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            psig[1]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        1.761ns  (logic 1.369ns (77.719%)  route 0.392ns (22.281%))
-  Logic Levels:           2  (FDCE=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y34         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[2]_lopt_replica/C
-    SLICE_X64Y34         FDCE (Prop_fdce_C_Q)         0.164     0.164 r  DUT/FSM_onehot_state_reg[2]_lopt_replica/Q
-                         net (fo=1, routed)           0.392     0.556    lopt_2
-    U3                   OBUF (Prop_obuf_I_O)         1.205     1.761 r  psig_OBUF[1]_inst/O
-                         net (fo=0)                   0.000     1.761    psig[1]
-    U3                                                                r  psig[1] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 sw
-                            (input port)
-  Destination:            DUT/FSM_onehot_state_reg[2]_lopt_replica/CLR
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        1.879ns  (logic 0.229ns (12.204%)  route 1.650ns (87.796%))
-  Logic Levels:           1  (IBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    V16                                               0.000     0.000 f  sw (IN)
-                         net (fo=0)                   0.000     0.000    sw
-    V16                  IBUF (Prop_ibuf_I_O)         0.229     0.229 f  sw_IBUF_inst/O
-                         net (fo=7, routed)           1.650     1.879    DUT/in1
-    SLICE_X64Y34         FDCE                                         f  DUT/FSM_onehot_state_reg[2]_lopt_replica/CLR
-  -------------------------------------------------------------------    -------------------
-
-Slack:                    inf
-  Source:                 DUT/FSM_onehot_state_reg[1]_lopt_replica/C
-                            (rising edge-triggered cell FDCE)
-  Destination:            csig[0]
-                            (output port)
-  Path Group:             (none)
-  Path Type:              Min at Fast Process Corner
-  Data Path Delay:        2.154ns  (logic 1.386ns (64.351%)  route 0.768ns (35.649%))
-  Logic Levels:           2  (FDCE=1 OBUF=1)
-
-    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
-  -------------------------------------------------------------------    -------------------
-    SLICE_X64Y40         FDCE                         0.000     0.000 r  DUT/FSM_onehot_state_reg[1]_lopt_replica/C
-    SLICE_X64Y40         FDCE (Prop_fdce_C_Q)         0.164     0.164 r  DUT/FSM_onehot_state_reg[1]_lopt_replica/Q
-                         net (fo=1, routed)           0.768     0.932    lopt
-    L1                   OBUF (Prop_obuf_I_O)         1.222     2.154 r  csig_OBUF[0]_inst/O
-                         net (fo=0)                   0.000     2.154    csig[0]
-    L1                                                                r  csig[0] (OUT)
-  -------------------------------------------------------------------    -------------------
-
-
-
 
 

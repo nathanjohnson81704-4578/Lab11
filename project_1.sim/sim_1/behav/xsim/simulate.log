@@ -1,0 +1,3 @@
+Time resolution is 1 ps
+$stop called at time : 170 ns : File "/home/a02421147/ECE2700/project_1/project_1.srcs/sim_1/new/TrafficTest.v" Line 57
+INFO: xsimkernel Simulation Memory Usage: 474900 KB (Peak: 532172 KB), Simulation CPU Usage: 1200 ms

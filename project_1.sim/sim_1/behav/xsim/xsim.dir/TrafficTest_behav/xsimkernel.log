@@ -2,3 +2,6 @@ Running: xsim.dir/TrafficTest_behav/xsimk -simmode gui -wdb TrafficTest_behav.wd
 Design successfully loaded
 Design Loading Memory Usage: 392904 KB (Peak: 393024 KB)
 Design Loading CPU Usage: 1190 ms
+Simulation completed
+Simulation Memory Usage: 474900 KB (Peak: 532172 KB)
+Simulation CPU Usage: 1200 ms

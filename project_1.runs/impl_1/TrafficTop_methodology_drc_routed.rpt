@@ -1,7 +1,7 @@
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version : Vivado v.2024.2.1 (lin64) Build 5266912 Sun Dec 15 09:03:31 MST 2024
-| Date         : Wed Dec  2 15:53:10 2026
+| Date         : Wed Dec  2 16:48:35 2026
 | Host         : el120-04.ece.usu.edu running 64-bit AlmaLinux 9.6 (Sage Margay)
 | Command      : report_methodology -file TrafficTop_methodology_drc_routed.rpt -pb TrafficTop_methodology_drc_routed.pb -rpx TrafficTop_methodology_drc_routed.rpx
 | Design       : TrafficTop
@@ -23,48 +23,12 @@ Table of Contents
           Floorplan: design_1
       Design limits: <entire design considered>
              Max checks: <unlimited>
-             Checks found: 7
-+-----------+------------------+-----------------------------+--------+
-| Rule      | Severity         | Description                 | Checks |
-+-----------+------------------+-----------------------------+--------+
-| TIMING-17 | Critical Warning | Non-clocked sequential cell | 7      |
-+-----------+------------------+-----------------------------+--------+
+             Checks found: 0
++------+----------+-------------+--------+
+| Rule | Severity | Description | Checks |
++------+----------+-------------+--------+
++------+----------+-------------+--------+
 
 2. REPORT DETAILS
 -----------------
-TIMING-17#1 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[0]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#2 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[1]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#3 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[1]_lopt_replica/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#4 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[2]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#5 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[2]_lopt_replica/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#6 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[3]/C is not reached by a timing clock
-Related violations: <none>
-
-TIMING-17#7 Critical Warning
-Non-clocked sequential cell  
-The clock pin DUT/FSM_onehot_state_reg[3]_lopt_replica/C is not reached by a timing clock
-Related violations: <none>
-
 
