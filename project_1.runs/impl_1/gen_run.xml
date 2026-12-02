@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenRun Id="impl_1" LaunchPart="xc7a35tcpg236-1" LaunchTime="1796251949">
+  <File Type="ROUTE-RQS-RPT" Name="route_report_qor_suggestions_0.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS" Name="TrafficTop_postroute_physopted.rqs"/>
+  <File Type="ROUTE-RQS" Name="TrafficTop_routed.rqs"/>
+  <File Type="WBT-USG" Name="usage_statistics_webtalk.html"/>
+  <File Type="BG-BGN" Name="TrafficTop.bgn"/>
+  <File Type="BITSTR-SYSDEF" Name="TrafficTop.sysdef"/>
+  <File Type="BITSTR-LTX" Name="debug_nets.ltx"/>
+  <File Type="BITSTR-LTX" Name="TrafficTop.ltx"/>
+  <File Type="RBD_FILE" Name="TrafficTop.rbd"/>
+  <File Type="NPI_FILE" Name="TrafficTop.npi"/>
+  <File Type="RNPI_FILE" Name="TrafficTop.rnpi"/>
+  <File Type="CFI_FILE" Name="TrafficTop.cfi"/>
+  <File Type="RCFI_FILE" Name="TrafficTop.rcfi"/>
+  <File Type="PL-PDI-FILE" Name="TrafficTop_pld.pdi"/>
+  <File Type="BOOT-PDI-FILE" Name="TrafficTop_boot.pdi"/>
+  <File Type="RDI-RDI" Name="TrafficTop.vdi"/>
+  <File Type="PDI-FILE" Name="TrafficTop.pdi"/>
+  <File Type="BITSTR-MMI" Name="TrafficTop.mmi"/>
+  <File Type="BITSTR-BMM" Name="TrafficTop_bd.bmm"/>
+  <File Type="BITSTR-NKY" Name="TrafficTop.nky"/>
+  <File Type="BITSTR-RBT" Name="TrafficTop.rbt"/>
+  <File Type="BITSTR-MSK" Name="TrafficTop.msk"/>
+  <File Type="BG-BIN" Name="TrafficTop.bin"/>
+  <File Type="POSTROUTE-PHYSOPT-RQS-RPT" Name="postroute_physopt_report_qor_suggestions_0.rpt"/>
+  <File Type="BG-BIT" Name="TrafficTop.bit"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-RPX" Name="TrafficTop_bus_skew_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW-PB" Name="TrafficTop_bus_skew_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-BUS-SKEW" Name="TrafficTop_bus_skew_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-RPX" Name="TrafficTop_timing_summary_postroute_physopted.rpx"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING-PB" Name="TrafficTop_timing_summary_postroute_physopted.pb"/>
+  <File Type="POSTROUTE-PHYSOPT-TIMING" Name="TrafficTop_timing_summary_postroute_physopted.rpt"/>
+  <File Type="POSTROUTE-PHYSOPT-BLACKBOX-DCP" Name="TrafficTop_postroute_physopt_bb.dcp"/>
+  <File Type="POSTROUTE-PHYSOPT-DCP" Name="TrafficTop_postroute_physopt.dcp"/>
+  <File Type="BG-DRC" Name="TrafficTop.drc"/>
+  <File Type="ROUTE-RQS-PB" Name="TrafficTop_rqs_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW-RPX" Name="TrafficTop_bus_skew_routed.rpx"/>
+  <File Type="ROUTE-BUS-SKEW-PB" Name="TrafficTop_bus_skew_routed.pb"/>
+  <File Type="ROUTE-BUS-SKEW" Name="TrafficTop_bus_skew_routed.rpt"/>
+  <File Type="PLACE-UTIL-PB" Name="TrafficTop_utilization_placed.pb"/>
+  <File Type="OPT-METHODOLOGY-DRC" Name="TrafficTop_methodology_drc_opted.rpt"/>
+  <File Type="PLACE-UTIL" Name="TrafficTop_utilization_placed.rpt"/>
+  <File Type="PLACE-CLK" Name="TrafficTop_clock_utilization_placed.rpt"/>
+  <File Type="PLACE-IO" Name="TrafficTop_io_placed.rpt"/>
+  <File Type="PHYSOPT-TIMING" Name="TrafficTop_timing_summary_physopted.rpt"/>
+  <File Type="PWROPT-DRC" Name="TrafficTop_drc_pwropted.rpt"/>
+  <File Type="PWROPT-TIMING" Name="TrafficTop_timing_summary_pwropted.rpt"/>
+  <File Type="OPT-DRC" Name="TrafficTop_drc_opted.rpt"/>
+  <File Type="PLACE-TIMING" Name="TrafficTop_timing_summary_placed.rpt"/>
+  <File Type="INIT-TIMING" Name="TrafficTop_timing_summary_init.rpt"/>
+  <File Type="PA-TCL" Name="TrafficTop.tcl"/>
+  <File Type="PLACE-CTRL" Name="TrafficTop_control_sets_placed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC" Name="TrafficTop_methodology_drc_routed.rpt"/>
+  <File Type="OPT-DCP" Name="TrafficTop_opt.dcp"/>
+  <File Type="OPT-RQA-PB" Name="TrafficTop_rqa_opted.pb"/>
+  <File Type="OPT-HWDEF" Name="TrafficTop.hwdef"/>
+  <File Type="POSTPLACE-PWROPT-TIMING" Name="TrafficTop_timing_summary_postplace_pwropted.rpt"/>
+  <File Type="REPORTS-TCL" Name="TrafficTop_reports.tcl"/>
+  <File Type="OPT-TIMING" Name="TrafficTop_timing_summary_opted.rpt"/>
+  <File Type="PLACE-SIMILARITY" Name="TrafficTop_incremental_reuse_placed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-PB" Name="TrafficTop_methodology_drc_routed.pb"/>
+  <File Type="PLACE-DCP" Name="TrafficTop_placed.dcp"/>
+  <File Type="PLACE-RQA-PB" Name="TrafficTop_rqa_placed.pb"/>
+  <File Type="PLACE-PRE-SIMILARITY" Name="TrafficTop_incremental_reuse_pre_placed.rpt"/>
+  <File Type="ROUTE-DRC-RPX" Name="TrafficTop_drc_routed.rpx"/>
+  <File Type="PWROPT-DCP" Name="TrafficTop_pwropt.dcp"/>
+  <File Type="POSTPLACE-PWROPT-DCP" Name="TrafficTop_postplace_pwropt.dcp"/>
+  <File Type="PHYSOPT-DCP" Name="TrafficTop_physopt.dcp"/>
+  <File Type="PHYSOPT-DRC" Name="TrafficTop_drc_physopted.rpt"/>
+  <File Type="ROUTE-ERROR-DCP" Name="TrafficTop_routed_error.dcp"/>
+  <File Type="ROUTE-DCP" Name="TrafficTop_routed.dcp"/>
+  <File Type="ROUTE-BLACKBOX-DCP" Name="TrafficTop_routed_bb.dcp"/>
+  <File Type="ROUTE-DRC" Name="TrafficTop_drc_routed.rpt"/>
+  <File Type="ROUTE-METHODOLOGY-DRC-RPX" Name="TrafficTop_methodology_drc_routed.rpx"/>
+  <File Type="ROUTE-DRC-PB" Name="TrafficTop_drc_routed.pb"/>
+  <File Type="ROUTE-PWR" Name="TrafficTop_power_routed.rpt"/>
+  <File Type="ROUTE-PWR-SUM" Name="TrafficTop_power_summary_routed.pb"/>
+  <File Type="ROUTE-PWR-RPX" Name="TrafficTop_power_routed.rpx"/>
+  <File Type="ROUTE-STATUS" Name="TrafficTop_route_status.rpt"/>
+  <File Type="ROUTE-STATUS-PB" Name="TrafficTop_route_status.pb"/>
+  <File Type="ROUTE-TIMINGSUMMARY" Name="TrafficTop_timing_summary_routed.rpt"/>
+  <File Type="ROUTE-TIMING-PB" Name="TrafficTop_timing_summary_routed.pb"/>
+  <File Type="ROUTE-TIMING-RPX" Name="TrafficTop_timing_summary_routed.rpx"/>
+  <File Type="ROUTE-SIMILARITY" Name="TrafficTop_incremental_reuse_routed.rpt"/>
+  <File Type="ROUTE-CLK" Name="TrafficTop_clock_utilization_routed.rpt"/>
+  <FileSet Name="sources" Type="DesignSrcs" RelSrcDir="$PSRCDIR/sources_1" RelGenDir="$PGENDIR/sources_1">
+    <Filter Type="Srcs"/>
+    <File Path="$PSRCDIR/sources_1/new/Traffic.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <File Path="$PSRCDIR/sources_1/new/TrafficTop.v">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+        <Attr Name="UsedIn" Val="simulation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="DesignMode" Val="RTL"/>
+      <Option Name="TopModule" Val="TrafficTop"/>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="constrs_in" Type="Constrs" RelSrcDir="$PSRCDIR/constrs_1" RelGenDir="$PGENDIR/constrs_1">
+    <Filter Type="Constrs"/>
+    <File Path="$PPRDIR/../../Downloads/Basys3Master.xdc">
+      <FileInfo>
+        <Attr Name="UsedIn" Val="synthesis"/>
+        <Attr Name="UsedIn" Val="implementation"/>
+      </FileInfo>
+    </File>
+    <Config>
+      <Option Name="ConstrsType" Val="XDC"/>
+    </Config>
+  </FileSet>
+  <FileSet Name="utils" Type="Utils" RelSrcDir="$PSRCDIR/utils_1" RelGenDir="$PGENDIR/utils_1">
+    <Filter Type="Utils"/>
+    <Config>
+      <Option Name="TopAutoSet" Val="TRUE"/>
+    </Config>
+  </FileSet>
+  <Strategy Version="1" Minor="2">
+    <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2024">
+      <Desc>Default settings for Implementation.</Desc>
+    </StratHandle>
+    <Step Id="init_design"/>
+    <Step Id="opt_design"/>
+    <Step Id="power_opt_design"/>
+    <Step Id="place_design"/>
+    <Step Id="post_place_power_opt_design"/>
+    <Step Id="phys_opt_design"/>
+    <Step Id="route_design"/>
+    <Step Id="post_route_phys_opt_design"/>
+    <Step Id="write_bitstream"/>
+  </Strategy>
+</GenRun>

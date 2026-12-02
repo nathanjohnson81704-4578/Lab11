@@ -1,0 +1,4 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02421147/ECE2700/project_1/project_1.srcs/sources_1/new/Traffic.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Traffic
+INFO: [VRFC 10-2263] Analyzing Verilog file "/home/a02421147/ECE2700/project_1/project_1.srcs/sim_1/new/TrafficTest.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module TrafficTest
